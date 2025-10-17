@@ -1,0 +1,5 @@
+{
+  "name": "Visual story generator",
+  "description": "Stream responses containing both images and text",
+  "requestFramePermissions": []
+}
